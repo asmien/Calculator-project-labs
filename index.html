@@ -2,18 +2,25 @@
 <html>
 <head>
     <title>My Calculator</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <h1>My Calculator</h1>
+    <div class="calculator-container">
+        <h1>My Calculator</h1>
 
-    <button onclick="addNumbers()">Add</button>
-    <button onclick="subtractNumbers()">Subtract</button>
-    <button onclick="multiplyNumbers()">Multiply</button>
-    <button onclick="divideNumbers()">Divide</button>
-    <button onclick="showHistory()">History</button>
+        <div class="buttons">
+            <button onclick="addNumbers()">Add</button>
+            <button onclick="subtractNumbers()">Subtract</button>
+            <button onclick="multiplyNumbers()">Multiply</button>
+            <button onclick="divideNumbers()">Divide</button>
+            <button onclick="showHistory()">History</button>
+        </div>
+    </div>
 
     <script src="calculator.js"></script>
 </body>
 </html>
+
 

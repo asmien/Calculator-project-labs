@@ -1,0 +1,48 @@
+
+
+body {
+    background: #f3eaff; 
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+}
+
+/* Main calculator box */
+.calculator-container {
+    background: #d6b4ff;      /* Light purple */
+    width: 350px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* Header */
+.calculator-container h1 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+/* Buttons section */
+.buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+/* Buttons design */
+button {
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    background: #a366ff;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #8b4dff;
+}
